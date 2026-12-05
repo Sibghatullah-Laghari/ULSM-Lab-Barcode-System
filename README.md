@@ -19,7 +19,7 @@ This project offers a straightforward framework for barcode processing in lab se
 * URL‑safe Base64 encoding and decoding routines.
 * Validation rules for patient IDs, sample IDs, and lab test codes.
 * Temporary in‑memory repository for storing sample entries.
-* Simple command‑line interface for demonstration and testing purposes.
+* Simple command‑line interface for demonstration and testing purposes..
 
 ## Technology Stack
 
