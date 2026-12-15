@@ -12,7 +12,7 @@ This project offers a straightforward framework for barcode processing in lab se
 * Generate barcode values based on laboratory sample metadata.
 * Decode barcode strings back into readable sample attributes.
 * Keep sample records in memory during the application runtime..
-* Validate all inputs prior to barcode generation or decoding.
+* Validate all inputs prior to barcode generation or decoding..
 
 ## Main Features
 
