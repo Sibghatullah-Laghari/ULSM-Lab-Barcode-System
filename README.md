@@ -9,7 +9,7 @@ A lightweight Java application for generating, decoding, and managing laboratory
 
 This project offers a straightforward framework for barcode processing in lab settings. It allows users to:-
 
-* Generate barcode values based on laboratory sample metadata.
+* Generate barcode values based on laboratory sample metadata..
 * Decode barcode strings back into readable sample attributes.
 * Keep sample records in memory during the application runtime..
 * Validate all inputs prior to barcode generation or decoding..
